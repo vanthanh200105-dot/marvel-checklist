@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LEGO Marvel Minifigure Checklist</title>
+<style>
+:root{--bg:#eef1f6;--card:#fff;--ink:#14213d;--red:#c8102e;--yel:#ffcf00;--line:#cfd6e4;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#101a30;--card:#1a2746;--ink:#eef1f6;--line:#32426b}}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 system-ui,sans-serif}
+header{background:var(--red);color:#fff;padding:24px 16px;border-bottom:8px solid var(--yel)}
+h1{margin:0;font:900 clamp(26px,6vw,46px)/1.05 "Arial Black",Impact,sans-serif}
+.wrap{max-width:1100px;margin:auto;padding:0 12px}
+.bar{position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:2;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+input[type=search],select{font:inherit;padding:8px;border:2px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}
+progress{flex:1;min-width:120px;accent-color:var(--red)}
+details{margin:10px 0}summary{font-weight:800;cursor:pointer;padding:8px 0;border-bottom:3px solid var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(105px,1fr));gap:8px;padding-top:10px}
+.f{background:var(--card);border:2px solid var(--line);border-radius:8px;padding:6px;text-align:center}
+.f.on{border-color:var(--yel);box-shadow:inset 0 -5px var(--yel)}
+.f button{all:unset;cursor:pointer;display:block;width:100%}.f button:focus-visible{outline:3px solid var(--red)}
+.f img,.no{width:100%;height:110px;object-fit:contain;background:#fff;border-radius:4px}
+.no{display:grid;place-items:center;color:#666;font-size:12px}
+.f a{color:inherit;font-size:13px}footer{padding:24px 0;font-size:13px}
+</style></head><body>
+<header><div class="wrap"><h1>LEGO Marvel Minifigure Checklist</h1><div>Bấm vào hình để đánh dấu đã sở hữu. Bấm mã để xem trên BrickLink.</div></div></header>
+<main class="wrap">
+<div class="bar"><input type="search" id="q" placeholder="Tìm nhân vật hoặc mã" aria-label="Tìm"><select id="s" aria-label="Lọc"><option value="">Tất cả</option><option value="1">Đã có</option><option value="0">Chưa có</option></select><b id="n"></b><progress id="p" value="0"></progress></div>
+<div id="list"></div>
+<footer>Trang fan làm để theo dõi bộ sưu tập, không bán hàng và không liên kết với LEGO hay Marvel. Ảnh và mã từ BrickLink; mục mới lấy từ Rebrickable. Tiến độ chỉ lưu trên trình duyệt này.</footer>
+</main>
+<script>
+const D=`Adam Warlock:877
+Agatha Harkness:colmar13
+Agent 13 (Sharon Carter):255
+Agent Coulson:1131 369
+AIM Agent:624 669 628 627 653 668 657
+Ajak:762
+Aldrich Killian:1041 67
+Alexander Pierce:920
+Amber Grant:725
+America Chavez:801
+Ant-Man:202 1045 201 516 563
+Anti-Venom:1010 1159 1116
+Armored Truck Driver:109 617
+Attuma:840
+Aunt May:544 1058 721 272
+Ayesha:378
+Baron Von Strucker:179
+Beast:colmar22
+Beetle:53
+Ben Grimm / The Thing:1051 1161
+Ben Urich:719
+Bernie the Cab Driver:720
+Berserker:425
+Betty Brant:726
+Bishop:996
+Black Cat:715
+Black Panther:842 1164 622 1019 728 839 807 263 865 478 466
+Black Widow:494 1012 35 629 637 851 186 881 922 907 675 571
+Blade:713
+Boomerang:1136
+Bruce Banner:408 854
+Bucky / White Wolf:col337
+Captain America (Sam Wilson):208 999 1096 1162 1003s 1003
+Captain America:28 106 625 908 852 14 1156 1093 495 264 729 184 736 973 1056 177 741 686 818 1011 1128 250 560 colmar05 374 214 228 295 751 1102
+Captain Carter:colmar10 749
+Captain Marvel:605 555 911 772 639 641 226
+Captain Stacy:286
+Carnage:632 723 541 683 187
+Chitauri:730 568 30 29
+Corvus Glaive:511
+Crossbones:262
+Cull Obsidian:507
+Cyclops:1160 941 992 117
+Daredevil:724
+Dead Strange:833
+Deadpool:32 427 520
+Death Dealer:705
+Doc Ock (nữ):796 869 1118
+Dock Worker:547
+Doctor Strange:909 802 509 296 777
+Dr. Doom:52 1163 1158 1154
+Dr. Erik Selvig:930
+Dr. Helen Cho:921
+Doctor Octopus:284 890 1120 707 1037 946 727 947 687 616s 616 548 40 1060 110
+Drax:387 879 125 977 837
+Druig:771
+Dum-E:933 1042 1036
+Ebony Maw:508 827
+Echo:colmar21
+Eddie Brock:1063
+Electro:141 891 945 951 105
+Erik Killmonger:469 477
+Extremis Soldier:71
+Falcon:1000s 1000 503 929 261 99 642
+Fire Demon:980
+Firefighter:579
+Firestar:712
+Gambit:994
+Gamora:976 388 colmar12 124 506
+Ghost (Ava Starr):518
+Ghost Rider:861 267 1095 678
+Ghost-Spider / Gwen:1109 863 954 1024 949 794 1117 868 1030 682 543
+Giant-Man:448
+Gilgamesh:768
+Goliath:colmar20
+Gorr:812
+Grandmaster:410
+Green Goblin:196 249 813 695 271 888 1066 545 957 803 102 1108 948
+Groot:978 389 381 935 501 743 836 874
+Gwen Stacy:718 colspi04
+Happy Hogan:606
+Hawkeye:302 626 969 925 34 172 1130 570 colmar18
+Hela:406
+Hobgoblin:1061 268
+Hotdog Vendor:1139
+Hulk:413 577 967 932 95 173 13 643 371 1138 1104 966 611 1013 1043 1149 212 798 982 857 37 252
+Human Torch / Johnny Storm:1174 1052
+Hydra:737 216 108 171 970 971
+Hydro-Man:581
+Hyperion:227
+Iceman:995a 995
+Ikaris:764
+Iron Fist:41
+Iron Hulk:1145
+Iron Legion:983 1035 168
+Iron Man:368 654 981 1157 1008 910 565 667 739 825 1097 1048 566 923 1015 1040 15 853 231 36 73 823 567 65 72a 167 974 1103 498 164 1017 254 405 828 496 497as 497a 731 1127 1046 904 824 573 27 914 806 1143 362 612 649 673s 673 655 575 952 232 759 229 213
+Iron Patriot:84 1038 1067
+Iron Skull:215
+Iron Spider:193 640 1047 692 1074 510
+Iron Venom:633 697
+Ironheart:1144 848 845
+J. Jonah Jameson:54 1100 1059 710
+Jean Grey:991 44
+Justin Hammer:367
+Karl Mordo:297 832
+Kate Bishop:colmar19
+Katy:699
+Kevin Feige:931
+King Namor:841
+Kingo:763
+Korg:752 814 810
+Kraven:270 1070
+Lizard:938
+Loki:33a 33 860 968 1146 486 644 411 colmar06
+M'Baku:846
+Magneto:119 1167 940 31 997 365
+Makkari:767
+Mantis:745 878 383
+Maria Hill:601 1129 183
+Maria Rambeau:597a
+Mary Jane:1062 103
+Masked Robber:422 421
+Mayday Parker:colspi11
+Miek:754 808
+Mighty Thor (Jane Foster):815
+MJ:776 894 583
+MODOK:101 656s 656
+Monica Rambeau / Photon:colmar03 912
+Moon Knight:colmar14 colmar15
+Morbius:856
+Ms. Marvel:375 799 913
+Mysterio:620 709 681 783 580 1101
+Mystique:1169
+Nakia:844 467
+Nebula:121 386 876 835 475 574
+Ned Leeds:602 893
+Nick Fury:554 56 758 585b 585a 1133 185
+Nightcrawler:1168
+Norman Osborn:1065
+Nova:51 128
+Obadiah Stane:738
+Officer Jefferson Morales:1031
+Okoye:476 847 870
+Outrider:505 871 561 562 872
+Pepper Potts / Rescue:926 740 1039 68 610 665
+Phastos:770
+Police Officer:203
+Pork Grind:698
+Power Man (Luke Cage):104
+Prison DODC Guard:1142
+Professor X:998 990
+Proxima Midnight:500
+Quicksilver:180 1072
+Razor Fist:702
+Red Guardian:676 1170
+Red Hulk:1001 370 1026
+Red She-Hulk:372
+Red Skull:652 107 750 251
+Reed Richards:1049 1165
+Rhino:192 1098 795 1106
+Robbie Robertson:716
+Rocket Raccoon:384 875 1068 742 936 90 858 122 569
+Rogue:942
+Ron Barney:717
+Ronan:126 937
+Ruth Bat-Seraph:1002
+Sakaaran / Sakaarian Guard:426 120
+Sandman:864 685 1112 537 480 191
+Scarlet Spider:274 479
+Scorpion:269 1137 361
+Sentry:1171
+Sersi:765
+Shang-Chi:700
+She-Hulk:373 colmar17
+SHIELD Agent:917 918 919 188
+Shuri:843 735 512
+Sinister Strange:830
+Spider-Girl:615 273
+Spider-Ham:638
+Spider-Man (Miles Morales):950 1034 1110 867 800 862 694 1099 855 679 943 985 540 190 1029 colspi01 colspi03
+Spider-Man (Peter Parker):797 1105 1111 955 1033 866 774 578 778 782 38 205 115 299 420 757 1053 1057 546 905 536 693 684 708 829 1020 139 248 360 691 1134 45 603 889 892 714 582 colspi10 colspi13
+Spider-Man 2099:539 1107 colspi05
+Spider-Man Noir:614b 614a
+Spider-Verse khác:colspi02 colspi06 colspi07 colspi08 colspi09 colspi12
+Spider-Woman:140 1064
+Sprite:769
+Star-Lord:499 744 873 834 975 380 123 127 474 385 colmar11
+Storm:116 993 colmar23
+Sue Storm:1050
+Super-Adaptoid:366
+Sylvie:colmar07
+Talos:553
+Tarantula:1135
+Taserface:382
+Taskmaster:631 674 100
+Taxi Driver:934
+Thanos:230 504 576 896 733 363 1094 1044 761 696 613 859 906 773
+The Ancient One:298
+The Collector:130
+The Mandarin / Wenwu:74 70 701
+The Punisher:722
+The Shocker:404
+The Spot:1032
+The Watcher:746
+Thena:766
+Thor:811 1166 1069 972 979 409 680 502 734 756 412 485 915 1014 804 645 170 623 98 18 572 753
+Throg:79710pb01
+Tombstone:1141
+Tony Stark:69 584 747 928 850 760 col336 666
+Trapster:1025
+Ultron:1073 176 1009 1148 253 924 169 175 166 165 209
+Ulysses Klaue:468
+Valkyrie:816 407 898 748
+Venom:1147 984 1113 542 690 895 711 664 113 55 1125
+Vision:916 178 303 colmar02
+Vulture:618 403 775 538 285
+War Machine:col334 646 66 755 944 819 987 1092 1054 820 564 258
+Wasp:927 517a 517
+Werewolf:colmar16
+Whiplash:821
+White Tiger:287
+Winter Soldier:1173 1016 1132 257 181 colmar04
+Wolverine:805 118 989 17 364 1155 939 colmar24
+Wong:col335 779 826 793
+Xialing:706
+Yelena Belova:1172 630
+Yellowjacket:189
+Yondu:379
+Zola:953
+Zombie Captain America:colmar09
+Zombie Hunter Spider-Man:colmar08
+Scarlet Witch:1018 831 897 732 256 174 colmar01`;
+const code=c=>/^\d{1,4}[abs]{0,2}$/.test(c)?'sh'+c.padStart(c.match(/^\d+/)[0].length<4?4+c.replace(/\d/g,'').length:c.length,'0'):c;
+const NEW={};
+let own={};try{own=JSON.parse(localStorage.marvelOwn||'{}')}catch(e){}
+const G=D.split('\n').map(l=>{const[n,c]=l.split(':');return{n,c:(c||'').split(' ').filter(Boolean).map(code)}}).filter(g=>g.c.length).sort((a,b)=>a.n.localeCompare(b.n));
+let total=G.reduce((t,g)=>t+g.c.length,0),open=new Set();
+function count(){const k=Object.keys(own).length;n.textContent=k+' / '+total;p.max=total;p.value=k}
+function card(c){const d=document.createElement('div');d.className='f'+(own[c]?' on':'');
+d.innerHTML=`<button aria-pressed="${!!own[c]}" aria-label="Đánh dấu ${c}"><img loading="lazy" alt="${c}" src="${NEW[c]?NEW[c].img:`https://img.bricklink.com/ItemImage/MN/0/${c}.png`}"></button><a target="_blank" rel="noopener" href="${NEW[c]?`https://rebrickable.com/minifigs/${c}/`:`https://www.bricklink.com/v2/catalog/catalogitem.page?M=${c}`}">${c}</a>`;
+d.querySelector('img').onerror=e=>e.target.outerHTML='<div class="no">Chưa tải được ảnh</div>';
+d.querySelector('button').onclick=e=>{own[c]?delete own[c]:own[c]=1;try{localStorage.marvelOwn=JSON.stringify(own)}catch(x){}d.classList.toggle('on');e.currentTarget.setAttribute('aria-pressed',!!own[c]);count()};return d}
+function draw(){const t=q.value.trim().toLowerCase(),f=s.value;list.textContent='';
+for(const g of G){const c=g.c.filter(c=>(!t||g.n.toLowerCase().includes(t)||c.includes(t))&&(!f||!!own[c]==+f));if(!c.length)continue;
+const d=document.createElement('details');d.innerHTML=`<summary>${g.n} (${c.length})</summary><div class="grid"></div>`;
+const fill=()=>{const x=d.lastChild;if(d.open&&!x.firstChild)x.append(...c.map(card))};
+d.ontoggle=()=>{d.open?open.add(g.n):open.delete(g.n);fill()};d.open=!!t||open.has(g.n);fill();list.append(d)}
+if(!list.firstChild)list.textContent='Không có minifigure nào khớp. Thử từ khóa hoặc bộ lọc khác.'}
+q.oninput=s.onchange=draw;count();draw();
+fetch('new.json',{cache:'no-store'}).then(r=>r.json()).then(a=>{for(const f of a){NEW[f.id]=f;G.unshift({n:'Mới: '+f.name.replace(/[<>&]/g,''),c:[f.id]});total++}count();draw()}).catch(()=>{});
+</script></body></html>
